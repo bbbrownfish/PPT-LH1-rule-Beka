@@ -1,0 +1,22 @@
+{
+  "updated": "2026-11-12",
+  "items": [
+    {
+      "item_name": "Personalized Animal Stacking Toy with Name | Baby Learning Toy for Grasping & Hand-Eye Coordination",
+      "sku_prefix": "Toy13-",
+      "production_name_zh": "叠叠乐",
+      "quantity_unit": "个",
+      "requires_order_ppt": false,
+      "do_not_call": [
+        "毛绒玩偶",
+        "摇铃"
+      ]
+    }
+  ],
+  "shipping_notice": {
+    "example": "和1个摇铃、1个叠叠乐一起发货",
+    "font_size_pt": 25,
+    "color": "FF0000",
+    "quantity_source": "Excel实际数量"
+  }
+}

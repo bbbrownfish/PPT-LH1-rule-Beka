@@ -1,0 +1,14 @@
+{
+  "name": "Bone",
+  "aliases": [
+    "bone",
+    "bones",
+    "骨头"
+  ],
+  "file": "icon_33.png",
+  "size": "large",
+  "style": "wool",
+  "stocking_position": "默认名字右边；骨头袜子04恰好两个icon时按描述顺序分别放名字左边、名字右边",
+  "added": "2026-11-06",
+  "updated": "2026-11-11"
+}

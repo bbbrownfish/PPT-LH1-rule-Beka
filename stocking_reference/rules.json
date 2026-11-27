@@ -1,0 +1,65 @@
+{
+  "updated": "2026-11-26",
+  "bone04_reference": {
+    "updated": "2026-11-16",
+    "description": "用户原图：红色骨头袜子，Baxter名字及白色骨头图案",
+    "runtime_copy": "assets/stocking_bone04.png",
+    "preserve_full_image_and_aspect_ratio": true,
+    "counts_as_customer_icon": false,
+    "status": "historical_only_superseded_by_exact_sku_color_catalog"
+  },
+  "name_position_label": {
+    "lines": [
+      "【{yarn_weight}】",
+      "产品长相和",
+      "名字制作位置"
+    ],
+    "font_size_pt": 16,
+    "font_family": "宋体",
+    "ooxml_font_family": "SimSun",
+    "color": "FF0000",
+    "alignment": "left",
+    "first_line_bold": true,
+    "other_lines_bold": false
+  },
+  "bone04_icon_positions": {
+    "1": [
+      "名字右边"
+    ],
+    "2": [
+      "名字左边",
+      "名字右边"
+    ]
+  },
+  "priority": "客户明确位置 > 骨头袜子04双icon规则 > 圣诞袜单icon默认名字右边",
+  "keep_name_frame_full_width": true,
+  "unknown_icon_policy": "不替代，保留原文并标红",
+  "image_policy": "按具体SKU、款式和颜色使用用户PPT对应图片，右上等比例，说明在图片下方；禁止跨颜色复用旧图，不计客户icon",
+  "historical_product_references": {
+    "骨头袜子04": "stocking_bone04.png",
+    "袜子01": "stocking01.png",
+    "雪花袜子05": "stocking05.png"
+  },
+  "product_reference_catalog": "product_reference/catalog.json",
+  "exact_sku_and_color_required": true,
+  "reference_panel": {
+    "position": "upper_left",
+    "example": "PPT优化案例.pptx",
+    "border": "thin_gray_round_rectangle",
+    "encloses": [
+      "product_image",
+      "three_line_label"
+    ]
+  },
+  "yarn_color_parentheses": "add paired parentheses around displayed yarn colors unless already enclosed",
+  "original_product_information": {
+    "scope": "all_slides_all_products_including_reference_exempt",
+    "position": "bottom_left",
+    "font_size_pt": 16,
+    "alignment": "left",
+    "preserve_original_text": true,
+    "allow_auto_shrink": false,
+    "avoid_name_qr_icons_footer": true
+  },
+  "missing_product_reference_policy": "leave_blank_without_missing_image_notice_or_empty_frame"
+}

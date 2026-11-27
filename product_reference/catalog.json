@@ -1,0 +1,294 @@
+{
+  "updated": "2026-11-26",
+  "source": "LH1-产品贴图.pptx",
+  "source_sha256": "49c9c359be50a51366e0bbe6c09f23fc6af6c3a5eafa99153b55b7441d258891",
+  "entries": [
+    {
+      "sku": "Stocking1-01-White",
+      "chinese_name": "白色袜子01",
+      "image": "product_reference/images/Stocking1-01-White.png",
+      "source_slide": 1,
+      "source_media": "ppt/media/image1.png",
+      "source_crop_100000": {},
+      "sha256": "9ecc0b179a71c74940566a4bf5d3fbb8f1539bd97e2e3e5a6dfbb44b68e46d6b",
+      "width_px": 299,
+      "height_px": 705,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Stocking1-01-Red",
+      "chinese_name": "红色袜子01",
+      "image": "product_reference/images/Stocking1-01-Red.png",
+      "source_slide": 1,
+      "source_media": "ppt/media/image2.png",
+      "source_crop_100000": {},
+      "sha256": "31cc7356a0acafce4084d18957130d862ac98a19b38cf9d8239f6b3b8ffeda4a",
+      "width_px": 290,
+      "height_px": 639,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Stocking1-01-Green",
+      "chinese_name": "绿色袜子01",
+      "image": "product_reference/images/Stocking1-01-Green.png",
+      "source_slide": 1,
+      "source_media": "ppt/media/image3.png",
+      "source_crop_100000": {},
+      "sha256": "2f12bada4fed7db3288dd30f90baf0ab92fb4a22dd6529144a1a684b1b0850de",
+      "width_px": 311,
+      "height_px": 658,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Stocking1-01-White+Red",
+      "chinese_name": "白拼红色袜子01",
+      "image": "product_reference/images/Stocking1-01-White+Red.png",
+      "source_slide": 1,
+      "source_media": "ppt/media/image4.png",
+      "source_crop_100000": {},
+      "sha256": "fa7d106ac572d9ddc762e61375f72d2a1ac3def757ee5a0a1e070a79a232bacd",
+      "width_px": 294,
+      "height_px": 640,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Stocking1-01-White+Green",
+      "chinese_name": "白拼绿色袜子01",
+      "image": "product_reference/images/Stocking1-01-White+Green.png",
+      "source_slide": 1,
+      "source_media": "ppt/media/image5.png",
+      "source_crop_100000": {},
+      "sha256": "ece2d727c89b554f1a686346bc38de75854ff89c72c57db6ac2217152a877791",
+      "width_px": 325,
+      "height_px": 612,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Stocking1-01-Green+White",
+      "chinese_name": "绿拼白色袜子01",
+      "image": "product_reference/images/Stocking1-01-Green+White.png",
+      "source_slide": 1,
+      "source_media": "ppt/media/image6.png",
+      "source_crop_100000": {},
+      "sha256": "4a112cabf632c4c582832fd72c19f2969b6caf925f329ea65982d362bf8f7bc2",
+      "width_px": 448,
+      "height_px": 772,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Stocking1-01-Red+White",
+      "chinese_name": "红拼白色袜子01",
+      "image": "product_reference/images/Stocking1-01-Red+White.png",
+      "source_slide": 1,
+      "source_media": "ppt/media/image7.png",
+      "source_crop_100000": {},
+      "sha256": "b74cc108ccc7f712defd60df18cc7f8229a4f0aa87466cb73e920806b6e307fa",
+      "width_px": 426,
+      "height_px": 781,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Stocking1-Bone-Red",
+      "chinese_name": "红色骨头袜子04",
+      "image": "product_reference/images/Stocking1-Bone-Red.png",
+      "source_slide": 2,
+      "source_media": "ppt/media/image8.png",
+      "source_crop_100000": {},
+      "sha256": "eecc687180993df27dffa070e323e80f3a2c03e2262e41c10ba81f75c0fd70ba",
+      "width_px": 623,
+      "height_px": 716,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Stocking1-Bone-Green",
+      "chinese_name": "绿色骨头袜子04",
+      "image": "product_reference/images/Stocking1-Bone-Green.png",
+      "source_slide": 2,
+      "source_media": "ppt/media/image9.png",
+      "source_crop_100000": {},
+      "sha256": "6255291d674e3861cbbea26be2897b9923c65b041a614c388b2239715b7989a9",
+      "width_px": 675,
+      "height_px": 762,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Stocking1-Bone-White",
+      "chinese_name": "白色骨头袜子04",
+      "image": "product_reference/images/Stocking1-Bone-White.png",
+      "source_slide": 2,
+      "source_media": "ppt/media/image10.png",
+      "source_crop_100000": {},
+      "sha256": "bced7702f80e4e4bac79902539de8a9c5630306c54ea925f5bc3368bca0bf7c9",
+      "width_px": 653,
+      "height_px": 789,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Stocking1-Bone-Khaki",
+      "chinese_name": "棕色骨头袜子04",
+      "image": "product_reference/images/Stocking1-Bone-Khaki.png",
+      "source_slide": 2,
+      "source_media": "ppt/media/image11.png",
+      "source_crop_100000": {},
+      "sha256": "e8d95bca2f611fd26654faae6e6048089b094a9aabda7b38a5ce06f65c986048",
+      "width_px": 645,
+      "height_px": 735,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Stocking1-05-Colorful",
+      "chinese_name": "彩色雪花袜子05",
+      "image": "product_reference/images/Stocking1-05-Colorful.png",
+      "source_slide": 3,
+      "source_media": "ppt/media/image12.jpeg",
+      "source_crop_100000": {
+        "l": 7095,
+        "t": 31259,
+        "r": 57731,
+        "b": 10333
+      },
+      "sha256": "13fc36cf596360088845ccbe643363ee2500b46e7057e11b933ead81551d6b3c",
+      "width_px": 380,
+      "height_px": 789,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Stocking1-05-Silver",
+      "chinese_name": "银色雪花袜子05",
+      "image": "product_reference/images/Stocking1-05-Silver.png",
+      "source_slide": 3,
+      "source_media": "ppt/media/image12.jpeg",
+      "source_crop_100000": {
+        "l": 33878,
+        "t": 29583,
+        "r": 30948,
+        "b": 12009
+      },
+      "sha256": "1abd78f226f65bbe18cad01f84f174136f436a9dd2d490bff8d34a31d3553eba",
+      "width_px": 380,
+      "height_px": 789,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Stocking1-05-Golden",
+      "chinese_name": "金色雪花袜子05",
+      "image": "product_reference/images/Stocking1-05-Golden.png",
+      "source_slide": 3,
+      "source_media": "ppt/media/image12.jpeg",
+      "source_crop_100000": {
+        "l": 60892,
+        "t": 29213,
+        "r": 3934,
+        "b": 12379
+      },
+      "sha256": "1f9a275435fb86768de8283dfd6fda3968cfc35ce24f5863bfcf65b95ae016ab",
+      "width_px": 380,
+      "height_px": 789,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Pencilbag04-S1-White",
+      "chinese_name": "白色笔袋04",
+      "image": "product_reference/images/Pencilbag04-S1-White.png",
+      "source_slide": 4,
+      "source_media": "ppt/media/image13.jpeg",
+      "source_crop_100000": {
+        "l": 11912,
+        "t": 25733,
+        "r": 47357,
+        "b": 51705
+      },
+      "sha256": "5979174a6622e0baeadebfd12344c4461e245911b4777ce171b3c5d39400b73d",
+      "width_px": 323,
+      "height_px": 179,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Pencilbag04-S1-Blue",
+      "chinese_name": "蓝色笔袋04",
+      "image": "product_reference/images/Pencilbag04-S1-Blue.png",
+      "source_slide": 4,
+      "source_media": "ppt/media/image13.jpeg",
+      "source_crop_100000": {
+        "l": 12944,
+        "t": 43112,
+        "r": 46325,
+        "b": 34326
+      },
+      "sha256": "661e862b1779d92e682d59ff36c8b9736c4de48f3a0ac428ea46b1e8bb85ad37",
+      "width_px": 323,
+      "height_px": 179,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Pencilbag04-S1-Green",
+      "chinese_name": "绿色笔袋04",
+      "image": "product_reference/images/Pencilbag04-S1-Green.png",
+      "source_slide": 4,
+      "source_media": "ppt/media/image13.jpeg",
+      "source_crop_100000": {
+        "l": 12331,
+        "t": 61735,
+        "r": 46938,
+        "b": 15703
+      },
+      "sha256": "ecda0ba6bc60e569cf020cd674fd7003d2fc35c985d60987b563c38a0f17a432",
+      "width_px": 323,
+      "height_px": 179,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Pencilbag04-S1-Pink",
+      "chinese_name": "粉色笔袋04",
+      "image": "product_reference/images/Pencilbag04-S1-Pink.png",
+      "source_slide": 4,
+      "source_media": "ppt/media/image13.jpeg",
+      "source_crop_100000": {
+        "l": 48739,
+        "t": 24088,
+        "r": 10530,
+        "b": 53350
+      },
+      "sha256": "2656137384a875aae919e1708e004638a9aff7dc64c4f6dac3336c55fc4323fe",
+      "width_px": 323,
+      "height_px": 179,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Pencilbag04-S1-Purple",
+      "chinese_name": "紫色笔袋04",
+      "image": "product_reference/images/Pencilbag04-S1-Purple.png",
+      "source_slide": 4,
+      "source_media": "ppt/media/image13.jpeg",
+      "source_crop_100000": {
+        "l": 50179,
+        "t": 42906,
+        "r": 9090,
+        "b": 34532
+      },
+      "sha256": "2551584b9efed7f88712222fb193a023f41e3021c9ee749a1a069125010f59c3",
+      "width_px": 324,
+      "height_px": 179,
+      "yarn_weight": "小毛线"
+    },
+    {
+      "sku": "Pencilbag04-S1-Orange",
+      "chinese_name": "桔色笔袋04",
+      "image": "product_reference/images/Pencilbag04-S1-Orange.png",
+      "source_slide": 4,
+      "source_media": "ppt/media/image13.jpeg",
+      "source_crop_100000": {
+        "l": 49771,
+        "t": 61529,
+        "r": 9498,
+        "b": 15909
+      },
+      "sha256": "cdd204ac0c88d75a92cbf1a21ff1be067cbc18756ac37517ca0d96d15fec0ab4",
+      "width_px": 324,
+      "height_px": 179,
+      "yarn_weight": "小毛线"
+    }
+  ],
+  "layout_example": "PPT优化案例.pptx",
+  "layout_example_sha256": "b2a5c86ba5ad125ab5d064fcbee441be2e2765a88b26c2ede97a933497267110"
+}
